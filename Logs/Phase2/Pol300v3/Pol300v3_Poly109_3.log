@@ -1,0 +1,56 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:24:19 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol300v3\Pol300v3_Poly109_3.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 114 rows, 49 columns and 296 nonzeros
+Model fingerprint: 0x71b71f1c
+Variable types: 29 continuous, 20 integer (20 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [3e+01, 2e+06]
+  Bounds range     [1e+00, 1e+04]
+  RHS range        [1e+00, 3e+04]
+Presolve removed 48 rows and 5 columns
+Presolve time: 0.00s
+Presolved: 66 rows, 44 columns, 270 nonzeros
+Variable types: 24 continuous, 20 integer (20 binary)
+Found heuristic solution: objective 1.087689e+07
+Found heuristic solution: objective 1.071210e+07
+Found heuristic solution: objective 1.048479e+07
+Found heuristic solution: objective 9325200.2854
+
+Root relaxation: objective 6.568291e+06, 19 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 6568290.84    0   15 9325200.29 6568290.84  29.6%     -    0s
+H    0     0                    9309360.9480 6568290.84  29.4%     -    0s
+H    0     0                    9256136.2685 8796196.90  4.97%     -    0s
+     0     0 9256136.27    0   13 9256136.27 9256136.27  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Cover: 1
+  Implied bound: 19
+  MIR: 1
+  RLT: 8
+  Relax-and-lift: 2
+
+Explored 1 nodes (53 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 6: 9.25614e+06 9.30936e+06 9.3252e+06 ... 1.08769e+07
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.256136268541e+06, best bound 9.256136268541e+06, gap 0.0000%

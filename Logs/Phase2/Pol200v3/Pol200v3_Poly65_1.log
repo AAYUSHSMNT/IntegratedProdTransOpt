@@ -1,0 +1,33 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:22:38 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol200v3\Pol200v3_Poly65_1.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 12 rows, 7 columns and 20 nonzeros
+Model fingerprint: 0xbddba1e7
+Variable types: 5 continuous, 2 integer (2 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+03]
+  Objective range  [8e+02, 8e+05]
+  Bounds range     [1e+00, 2e+03]
+  RHS range        [1e+00, 6e+03]
+Presolve removed 12 rows and 7 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 96 available processors)
+
+Solution count 1: 3.34422e+06 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.344222480800e+06, best bound 3.344222480800e+06, gap 0.0000%

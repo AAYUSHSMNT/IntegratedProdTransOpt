@@ -1,0 +1,84 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:44:16 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol150v5\Pol150v5_Poly23_4.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 418 rows, 161 columns and 1168 nonzeros
+Model fingerprint: 0x1216135f
+Variable types: 89 continuous, 72 integer (72 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e+02, 7e+06]
+  Bounds range     [1e+00, 8e+03]
+  RHS range        [1e+00, 2e+04]
+Presolve removed 160 rows and 9 columns
+Presolve time: 0.01s
+Presolved: 258 rows, 152 columns, 1598 nonzeros
+Variable types: 80 continuous, 72 integer (72 binary)
+Found heuristic solution: objective 6.662928e+07
+Found heuristic solution: objective 5.645393e+07
+
+Root relaxation: objective 1.627544e+07, 45 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.6275e+07    0   27 5.6454e+07 1.6275e+07  71.2%     -    0s
+H    0     0                    5.273965e+07 1.6275e+07  69.1%     -    0s
+H    0     0                    4.195287e+07 1.6275e+07  61.2%     -    0s
+H    0     0                    3.437167e+07 1.6275e+07  52.6%     -    0s
+     0     0 2.1576e+07    0   27 3.4372e+07 2.1576e+07  37.2%     -    0s
+     0     0 2.1611e+07    0   27 3.4372e+07 2.1611e+07  37.1%     -    0s
+     0     0 2.1682e+07    0   27 3.4372e+07 2.1682e+07  36.9%     -    0s
+H    0     0                    3.377876e+07 2.1682e+07  35.8%     -    0s
+     0     0 2.4573e+07    0   15 3.3779e+07 2.4573e+07  27.3%     -    0s
+     0     0 2.4590e+07    0   19 3.3779e+07 2.4590e+07  27.2%     -    0s
+     0     0 2.4594e+07    0   19 3.3779e+07 2.4594e+07  27.2%     -    0s
+     0     0 2.5024e+07    0   20 3.3779e+07 2.5024e+07  25.9%     -    0s
+     0     0 2.5114e+07    0   21 3.3779e+07 2.5114e+07  25.7%     -    0s
+     0     0 2.5114e+07    0   20 3.3779e+07 2.5114e+07  25.7%     -    0s
+H    0     0                    3.274638e+07 2.5114e+07  23.3%     -    0s
+     0     0 2.5791e+07    0   18 3.2746e+07 2.5791e+07  21.2%     -    0s
+     0     0 2.5791e+07    0   22 3.2746e+07 2.5791e+07  21.2%     -    0s
+     0     0 2.5791e+07    0   22 3.2746e+07 2.5791e+07  21.2%     -    0s
+     0     0 2.5791e+07    0   23 3.2746e+07 2.5791e+07  21.2%     -    0s
+     0     0 2.6072e+07    0   23 3.2746e+07 2.6072e+07  20.4%     -    0s
+     0     0 2.6264e+07    0   23 3.2746e+07 2.6264e+07  19.8%     -    0s
+     0     0 2.6487e+07    0   25 3.2746e+07 2.6487e+07  19.1%     -    0s
+     0     0 2.6487e+07    0   25 3.2746e+07 2.6487e+07  19.1%     -    0s
+     0     0 2.6487e+07    0   25 3.2746e+07 2.6487e+07  19.1%     -    0s
+     0     0 2.6659e+07    0   18 3.2746e+07 2.6659e+07  18.6%     -    0s
+     0     0 2.6659e+07    0   18 3.2746e+07 2.6659e+07  18.6%     -    0s
+     0     0 2.6659e+07    0   18 3.2746e+07 2.6659e+07  18.6%     -    0s
+     0     0 2.7499e+07    0   22 3.2746e+07 2.7499e+07  16.0%     -    0s
+     0     0 2.7499e+07    0   22 3.2746e+07 2.7499e+07  16.0%     -    0s
+     0     0 2.7874e+07    0   22 3.2746e+07 2.7874e+07  14.9%     -    0s
+     0     2 2.7874e+07    0   22 3.2746e+07 2.7874e+07  14.9%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 1
+  Implied bound: 57
+  Clique: 1
+  MIR: 26
+  Flow cover: 3
+  RLT: 21
+  Relax-and-lift: 10
+  BQP: 1
+
+Explored 413 nodes (5596 simplex iterations) in 0.41 seconds (0.10 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 7: 3.27464e+07 3.37788e+07 3.43717e+07 ... 6.66293e+07
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 3.274637989951e+07, best bound 3.274637989951e+07, gap 0.0000%

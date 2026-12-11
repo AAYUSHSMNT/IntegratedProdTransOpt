@@ -1,0 +1,68 @@
+
+Gurobi 12.0.1 (win64) logging started Fri Dec 11 11:48:27 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol250v6\Pol250v6_Poly68_6.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 242 rows, 97 columns and 660 nonzeros
+Model fingerprint: 0x715b6ce3
+Variable types: 55 continuous, 42 integer (42 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [1e+02, 6e+06]
+  Bounds range     [1e+00, 1e+04]
+  RHS range        [1e+00, 4e+04]
+Presolve removed 96 rows and 7 columns
+Presolve time: 0.01s
+Presolved: 146 rows, 90 columns, 748 nonzeros
+Variable types: 48 continuous, 42 integer (42 binary)
+Found heuristic solution: objective 3.969484e+07
+Found heuristic solution: objective 3.881718e+07
+
+Root relaxation: objective 1.695057e+07, 38 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.6951e+07    0   22 3.8817e+07 1.6951e+07  56.3%     -    0s
+H    0     0                    3.090651e+07 1.6951e+07  45.2%     -    0s
+     0     0 2.1184e+07    0   11 3.0907e+07 2.1184e+07  31.5%     -    0s
+H    0     0                    2.986148e+07 2.1249e+07  28.8%     -    0s
+     0     0 2.1391e+07    0   15 2.9861e+07 2.1391e+07  28.4%     -    0s
+     0     0 2.1391e+07    0   15 2.9861e+07 2.1391e+07  28.4%     -    0s
+H    0     0                    2.953665e+07 2.2985e+07  22.2%     -    0s
+     0     0 2.2985e+07    0   12 2.9537e+07 2.2985e+07  22.2%     -    0s
+H    0     0                    2.922749e+07 2.3028e+07  21.2%     -    0s
+     0     0 2.3283e+07    0   12 2.9227e+07 2.3283e+07  20.3%     -    0s
+     0     0 2.3473e+07    0   11 2.9227e+07 2.3473e+07  19.7%     -    0s
+     0     0 2.3519e+07    0   11 2.9227e+07 2.3519e+07  19.5%     -    0s
+     0     0 2.3585e+07    0   13 2.9227e+07 2.3585e+07  19.3%     -    0s
+     0     0 2.3651e+07    0   13 2.9227e+07 2.3651e+07  19.1%     -    0s
+     0     0 2.3907e+07    0   13 2.9227e+07 2.3907e+07  18.2%     -    0s
+     0     0 2.4099e+07    0   14 2.9227e+07 2.4099e+07  17.5%     -    0s
+     0     0 2.4361e+07    0   14 2.9227e+07 2.4361e+07  16.6%     -    0s
+     0     0 2.4580e+07    0   14 2.9227e+07 2.4580e+07  15.9%     -    0s
+     0     2 2.4580e+07    0   14 2.9227e+07 2.4580e+07  15.9%     -    0s
+
+Cutting planes:
+  Cover: 2
+  Implied bound: 35
+  MIR: 14
+  Flow cover: 1
+  RLT: 9
+
+Explored 121 nodes (1416 simplex iterations) in 0.34 seconds (0.04 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 6: 2.92275e+07 2.95367e+07 2.98615e+07 ... 3.96948e+07
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.922749117786e+07, best bound 2.922749117786e+07, gap 0.0000%

@@ -1,0 +1,52 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:24:18 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol300v3\Pol300v3_Poly101_3.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 114 rows, 49 columns and 296 nonzeros
+Model fingerprint: 0xec4a52af
+Variable types: 29 continuous, 20 integer (20 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [6e+01, 8e+05]
+  Bounds range     [1e+00, 1e+04]
+  RHS range        [1e+00, 3e+04]
+Presolve removed 48 rows and 5 columns
+Presolve time: 0.00s
+Presolved: 66 rows, 44 columns, 270 nonzeros
+Variable types: 24 continuous, 20 integer (20 binary)
+Found heuristic solution: objective 5496236.8853
+Found heuristic solution: objective 5424985.4325
+Found heuristic solution: objective 5034587.9266
+
+Root relaxation: objective 1.903276e+06, 23 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1903275.72    0   16 5034587.93 1903275.72  62.2%     -    0s
+H    0     0                    4739964.9896 1903275.72  59.8%     -    0s
+     0     0 3327035.35    0   13 4739964.99 3327035.35  29.8%     -    0s
+     0     0 4739964.99    0   14 4739964.99 4739964.99  0.00%     -    0s
+
+Cutting planes:
+  Implied bound: 15
+  RLT: 1
+  BQP: 1
+
+Explored 1 nodes (62 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 4: 4.73996e+06 5.03459e+06 5.42499e+06 5.49624e+06 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.739964989625e+06, best bound 4.739964989625e+06, gap 0.0000%

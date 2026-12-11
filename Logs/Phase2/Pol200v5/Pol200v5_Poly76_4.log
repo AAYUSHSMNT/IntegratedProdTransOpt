@@ -1,0 +1,53 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 18:53:00 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol200v5\Pol200v5_Poly76_4.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 68 rows, 31 columns and 168 nonzeros
+Model fingerprint: 0x26f0f584
+Variable types: 19 continuous, 12 integer (12 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [4e+02, 6e+06]
+  Bounds range     [1e+00, 8e+03]
+  RHS range        [1e+00, 2e+04]
+Found heuristic solution: objective 3.758416e+07
+Presolve removed 30 rows and 4 columns
+Presolve time: 0.00s
+Presolved: 38 rows, 27 columns, 135 nonzeros
+Variable types: 15 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 1.607465e+07, 26 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.6075e+07    0   11 3.7584e+07 1.6075e+07  57.2%     -    0s
+H    0     0                    2.982790e+07 1.6075e+07  46.1%     -    0s
+H    0     0                    2.701568e+07 1.6075e+07  40.5%     -    0s
+H    0     0                    2.667768e+07 1.6075e+07  39.7%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  Implied bound: 13
+  MIR: 1
+  Flow cover: 1
+  RLT: 3
+  Relax-and-lift: 1
+
+Explored 1 nodes (26 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 4: 2.66777e+07 2.70157e+07 2.98279e+07 3.75842e+07 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.667767556002e+07, best bound 2.667767556002e+07, gap 0.0000%

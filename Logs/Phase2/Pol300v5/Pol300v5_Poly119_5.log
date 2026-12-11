@@ -1,0 +1,52 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 22:46:09 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol300v5\Pol300v5_Poly119_5.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 114 rows, 49 columns and 296 nonzeros
+Model fingerprint: 0x8a8a03ab
+Variable types: 29 continuous, 20 integer (20 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [7e+01, 2e+06]
+  Bounds range     [1e+00, 1e+04]
+  RHS range        [1e+00, 3e+04]
+Presolve removed 48 rows and 5 columns
+Presolve time: 0.00s
+Presolved: 66 rows, 44 columns, 270 nonzeros
+Variable types: 24 continuous, 20 integer (20 binary)
+Found heuristic solution: objective 7959571.9030
+Found heuristic solution: objective 7330888.0239
+
+Root relaxation: objective 5.997313e+06, 28 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5997312.65    0   15 7330888.02 5997312.65  18.2%     -    0s
+     0     0 6110427.83    0   14 7330888.02 6110427.83  16.6%     -    0s
+     0     0 7330888.02    0    6 7330888.02 7330888.02  0.00%     -    0s
+
+Cutting planes:
+  Cover: 2
+  Implied bound: 15
+  GUB cover: 1
+  RLT: 3
+  Relax-and-lift: 1
+
+Explored 1 nodes (53 simplex iterations) in 0.05 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 2: 7.33089e+06 7.95957e+06 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.330888023856e+06, best bound 7.330888023856e+06, gap 0.0000%

@@ -1,0 +1,54 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:31:09 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol200v4\Pol200v4_Poly51_3.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 114 rows, 49 columns and 296 nonzeros
+Model fingerprint: 0xde9d99dd
+Variable types: 29 continuous, 20 integer (20 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+04]
+  Objective range  [1e+02, 5e+06]
+  Bounds range     [1e+00, 6e+03]
+  RHS range        [1e+00, 2e+04]
+Presolve removed 48 rows and 5 columns
+Presolve time: 0.00s
+Presolved: 66 rows, 44 columns, 270 nonzeros
+Variable types: 24 continuous, 20 integer (20 binary)
+Found heuristic solution: objective 2.371695e+07
+Found heuristic solution: objective 2.346847e+07
+Found heuristic solution: objective 1.609771e+07
+
+Root relaxation: objective 9.793441e+06, 22 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 9793440.71    0   13 1.6098e+07 9793440.71  39.2%     -    0s
+H    0     0                    1.493578e+07 9793440.71  34.4%     -    0s
+     0     0 1.4038e+07    0   13 1.4936e+07 1.4038e+07  6.01%     -    0s
+     0     0 1.4829e+07    0    6 1.4936e+07 1.4829e+07  0.71%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Implied bound: 14
+  MIR: 1
+  Zero half: 1
+  RLT: 2
+
+Explored 1 nodes (63 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 4: 1.49358e+07 1.60977e+07 2.34685e+07 2.37169e+07 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.493578366605e+07, best bound 1.493578366605e+07, gap 0.0000%

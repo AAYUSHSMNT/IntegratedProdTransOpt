@@ -1,0 +1,52 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:29:28 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol250v4\Pol250v4_Poly93_3.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 114 rows, 49 columns and 296 nonzeros
+Model fingerprint: 0x718b3586
+Variable types: 29 continuous, 20 integer (20 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e+02, 4e+06]
+  Bounds range     [1e+00, 8e+03]
+  RHS range        [1e+00, 2e+04]
+Found heuristic solution: objective 1.430008e+07
+Presolve removed 48 rows and 5 columns
+Presolve time: 0.00s
+Presolved: 66 rows, 44 columns, 270 nonzeros
+Variable types: 24 continuous, 20 integer (20 binary)
+
+Root relaxation: objective 7.940419e+06, 27 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 7940419.43    0   16 1.4300e+07 7940419.43  44.5%     -    0s
+     0     0 1.3190e+07    0   12 1.4300e+07 1.3190e+07  7.77%     -    0s
+     0     0 1.3360e+07    0   11 1.4300e+07 1.3360e+07  6.58%     -    0s
+H    0     0                    1.409682e+07 1.3568e+07  3.75%     -    0s
+     0     0 1.4097e+07    0   11 1.4097e+07 1.4097e+07  0.00%     -    0s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 18
+  Relax-and-lift: 1
+  BQP: 3
+
+Explored 1 nodes (75 simplex iterations) in 0.03 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 2: 1.40968e+07 1.43001e+07 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.409682118159e+07, best bound 1.409682118159e+07, gap 0.0000%

@@ -1,0 +1,119 @@
+
+Gurobi 14.0.0 (win64) logging started Thu Dec 10 15:25:25 2026
+
+Set parameter LogFile to value "C:/Users/aayush.WIN-BG99BFGPU6S/Desktop/Polyhouse/Logs/Phase1/Pol150v4_Phase1.log"
+Set parameter OutputFlag to value 1
+Set parameter InfUnbdInfo to value 1
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+InfUnbdInfo  1
+
+Optimize a model with 1090 rows, 199160 columns and 596960 nonzeros (Min)
+Model fingerprint: 0xb6e24015
+Model has 199160 linear objective coefficients
+Variable types: 198900 continuous, 260 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [4e-04, 8e+03]
+  Objective range  [2e+00, 3e+03]
+  Bounds range     [1e+00, 2e+04]
+  RHS range        [2e+01, 2e+04]
+
+Found heuristic solution: objective 8248455.2390
+Presolve time: 1.15s
+Presolved: 1090 rows, 199160 columns, 596960 nonzeros
+Variable types: 198900 continuous, 260 integer (260 binary)
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Ordering time: 0.04s
+
+Barrier statistics:
+ AA' NZ     : 2.489e+05
+ Factor NZ  : 3.603e+05 (roughly 80 MB of memory)
+ Factor Ops : 1.422e+08 (less than 1 second per iteration)
+ Threads    : 30
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.92635974e+10 -1.69812411e+09  1.43e+06 5.68e-14  1.86e+05     2s
+   1   5.34337636e+09 -1.20530876e+09  4.05e+05 1.11e+02  5.40e+04     2s
+   2   3.21958728e+08 -3.80852572e+08  2.42e+04 9.09e-13  3.91e+03     2s
+   3   3.24663160e+07 -4.82548087e+07  1.91e+03 3.41e-13  3.59e+02     2s
+   4   2.05948507e+07 -1.26640307e+07  9.84e+02 2.13e-13  1.47e+02     2s
+   5   1.79757004e+07 -6.68083824e+06  7.87e+02 1.71e-13  1.06e+02     2s
+   6   1.08437325e+07 -1.90390439e+06  2.61e+02 2.84e-13  4.27e+01     3s
+   7   7.59538838e+06  1.40429328e+06  3.86e+01 1.28e-13  1.64e+01     3s
+   8   6.82223030e+06  3.69201358e+06  9.32e+00 1.44e-13  7.88e+00     3s
+   9   6.49768978e+06  4.60328984e+06  4.25e+00 1.14e-13  4.72e+00     3s
+  10   6.21113330e+06  5.02576249e+06  1.83e+00 1.14e-13  2.95e+00     3s
+  11   6.05106037e+06  5.25409452e+06  1.07e+00 8.68e-14  1.98e+00     3s
+  12   5.86887895e+06  5.37665317e+06  5.05e-01 1.14e-13  1.23e+00     3s
+  13   5.74746035e+06  5.46045929e+06  2.41e-01 1.03e-13  7.16e-01     3s
+  14   5.69569039e+06  5.49988964e+06  1.60e-01 8.31e-14  4.88e-01     3s
+  15   5.62788067e+06  5.52851296e+06  7.29e-02 1.14e-13  2.48e-01     3s
+  16   5.59623458e+06  5.53708317e+06  4.12e-02 8.80e-14  1.48e-01     3s
+  17   5.56152645e+06  5.54810203e+06  8.24e-03 1.14e-13  3.35e-02     3s
+  18   5.55510767e+06  5.55044612e+06  2.87e-03 8.30e-14  1.16e-02     3s
+  19   5.55190455e+06  5.55124666e+06  3.11e-04 1.14e-13  1.64e-03     3s
+  20   5.55152997e+06  5.55142669e+06  3.28e-05 1.14e-13  2.58e-04     3s
+  21   5.55149970e+06  5.55147251e+06  1.32e-05 1.14e-13  6.80e-05     3s
+  22   5.55147914e+06  5.55147575e+06  2.27e-08 1.14e-13  8.50e-06     3s
+  23   5.55147908e+06  5.55147860e+06  1.63e-08 1.14e-13  1.19e-06     3s
+  24   5.55147892e+06  5.55147877e+06  5.36e-09 1.14e-13  3.99e-07     3s
+  25   5.55147883e+06  5.55147882e+06  1.65e-09 1.14e-13  1.92e-08     3s
+  26   5.55147883e+06  5.55147883e+06  3.29e-10 9.43e-14  4.95e-09     3s
+
+Barrier solved model in 26 iterations and 3.49 seconds (2.54 work units)
+Optimal objective 5.55147883e+06
+
+Crossover time: 0.08 seconds (0.01 work units)
+Concurrent spin time: 0.28s (can be avoided by choosing Method=3)
+
+Solved with primal simplex
+
+Root relaxation: objective 5.551479e+06, 62458 iterations, 2.51 seconds (0.95 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 5551478.83    0    7 8248455.24 5551478.83  32.7%     -    4s
+H    0     0                    5558862.1616 5551478.83  0.13%     -    4s
+H    0     0                    5557085.8759 5551478.83  0.10%     -    5s
+     0     0 5551702.54    0    6 5557085.88 5551702.54  0.10%     -    5s
+H    0     0                    5555449.0575 5551702.54  0.07%     -    6s
+     0     0 5551768.37    0    6 5555449.06 5551768.37  0.07%     -    6s
+     0     0 5552016.77    0    6 5555449.06 5552016.77  0.06%     -    7s
+     0     0 5552069.58    0    6 5555449.06 5552069.58  0.06%     -    7s
+     0     0 5552069.95    0    6 5555449.06 5552069.95  0.06%     -    8s
+H    0     0                    5555237.7075 5552069.95  0.06%     -    8s
+H    0     0                    5553055.1559 5552072.56  0.02%     -    8s
+     0     0 5552075.51    0    6 5553055.16 5552075.51  0.02%     -    8s
+     0     0 5552098.35    0    6 5553055.16 5552098.35  0.02%     -    9s
+     0     0 5552128.69    0    6 5553055.16 5552128.69  0.02%     -    9s
+     0     0 5552145.52    0    6 5553055.16 5552145.52  0.02%     -   10s
+     0     0 5552185.84    0    6 5553055.16 5552185.84  0.02%     -   11s
+     0     0 5552188.97    0    6 5553055.16 5552188.97  0.02%     -   12s
+     0     0 5552188.97    0    6 5553055.16 5552188.97  0.02%     -   12s
+     0     2 5552188.97    0    6 5553055.16 5552188.97  0.02%     -   14s
+     1     4 5552188.97    1    5 5553055.16 5552188.97  0.02%  15.0   15s
+H   50    33                    5552378.8192 5552188.97  0.00%  32.9   19s
+
+Cutting planes:
+  Implied bound: 56
+  MIR: 10
+  Flow cover: 6
+
+Explored 66 nodes (64732 simplex iterations) in 19.97 seconds (6.41 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 7: 5.55238e+06 5.55306e+06 5.55524e+06 ... 8.24846e+06
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 5.552378819232e+06, best bound 5.552188974788e+06, gap 0.0034%

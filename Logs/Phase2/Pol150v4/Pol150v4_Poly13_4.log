@@ -1,0 +1,55 @@
+
+Gurobi 12.0.1 (win64) logging started Thu Dec 10 15:25:59 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol150v4\Pol150v4_Poly13_4.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 114 rows, 49 columns and 296 nonzeros
+Model fingerprint: 0xaf22e0c8
+Variable types: 29 continuous, 20 integer (20 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e+02, 5e+06]
+  Bounds range     [1e+00, 8e+03]
+  RHS range        [1e+00, 2e+04]
+Found heuristic solution: objective 3.660540e+07
+Presolve removed 48 rows and 5 columns
+Presolve time: 0.00s
+Presolved: 66 rows, 44 columns, 270 nonzeros
+Variable types: 24 continuous, 20 integer (20 binary)
+
+Root relaxation: objective 1.287467e+07, 18 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1.2875e+07    0   16 3.6605e+07 1.2875e+07  64.8%     -    0s
+H    0     0                    2.403334e+07 1.2875e+07  46.4%     -    0s
+H    0     0                    2.315121e+07 1.2875e+07  44.4%     -    0s
+     0     0 2.1092e+07    0   13 2.3151e+07 2.1092e+07  8.89%     -    0s
+     0     0 2.1092e+07    0   13 2.3151e+07 2.1092e+07  8.89%     -    0s
+     0     0 2.1272e+07    0   13 2.3151e+07 2.1272e+07  8.12%     -    0s
+     0     0 2.3151e+07    0    8 2.3151e+07 2.3151e+07  0.00%     -    0s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 15
+  MIR: 1
+  RLT: 3
+  BQP: 2
+
+Explored 1 nodes (74 simplex iterations) in 0.04 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 3: 2.31512e+07 2.40333e+07 3.66054e+07 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.315120698347e+07, best bound 2.315120698347e+07, gap 0.0000%
