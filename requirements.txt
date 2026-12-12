@@ -1,0 +1,7 @@
+# Python packages used by New_Two-phase_model.ipynb.
+# AMPL and Gurobi also need their own licences (see README).
+amplpy
+pyomo
+gurobipy==12.0.1   # version used for Phase 2 in the paper
+pandas
+openpyxl
