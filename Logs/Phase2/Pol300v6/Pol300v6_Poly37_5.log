@@ -1,7 +1,7 @@
 
-Gurobi 12.0.1 (win64) logging started Thu Dec 10 13:00:16 2026
+Gurobi 12.0.1 (win64) logging started Sat Dec 12 12:54:57 2026
 
-Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol300v6\Pol300v6_Poly37_5.log"
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2_Rerun\Pol300v6\Pol300v6_Poly37_5.log"
 Set parameter OutputFlag to value 1
 Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
 
@@ -40,7 +40,7 @@ Cutting planes:
   MIR: 3
   RLT: 2
 
-Explored 1 nodes (40 simplex iterations) in 0.04 seconds (0.00 work units)
+Explored 1 nodes (40 simplex iterations) in 0.03 seconds (0.00 work units)
 Thread count was 32 (of 96 available processors)
 
 Solution count 1: 2.67803e+06 

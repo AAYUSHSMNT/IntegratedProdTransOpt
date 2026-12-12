@@ -1,7 +1,7 @@
 
-Gurobi 12.0.1 (win64) logging started Thu Dec 10 13:00:12 2026
+Gurobi 12.0.1 (win64) logging started Sat Dec 12 12:54:52 2026
 
-Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol300v6\Pol300v6_Poly3_6.log"
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2_Rerun\Pol300v6\Pol300v6_Poly3_6.log"
 Set parameter OutputFlag to value 1
 Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
 
@@ -13,7 +13,7 @@ TimeLimit  7200
 LogToConsole  0
 
 Optimize a model with 172 rows, 71 columns and 460 nonzeros
-Model fingerprint: 0x132f882a
+Model fingerprint: 0x39cd0e21
 Variable types: 41 continuous, 30 integer (30 binary)
 Coefficient statistics:
   Matrix range     [1e+00, 2e+04]
@@ -39,7 +39,7 @@ H    0     0                    1.031507e+07 6178468.83  40.1%     -    0s
      0     0 6178468.83    0    9 1.0315e+07 6178468.83  40.1%     -    0s
      0     0 6178468.83    0    9 1.0315e+07 6178468.83  40.1%     -    0s
      0     0 7265720.98    0   16 1.0315e+07 7265720.98  29.6%     -    0s
-     0     0 8187005.46    0   15 1.0315e+07 8187005.46  20.6%     -    0s
+     0     0 7822677.98    0   15 1.0315e+07 7822677.98  24.2%     -    0s
 
 Cutting planes:
   Gomory: 1
@@ -50,7 +50,7 @@ Cutting planes:
   Relax-and-lift: 3
   BQP: 1
 
-Explored 1 nodes (113 simplex iterations) in 0.06 seconds (0.01 work units)
+Explored 1 nodes (113 simplex iterations) in 0.05 seconds (0.01 work units)
 Thread count was 32 (of 96 available processors)
 
 Solution count 4: 1.03151e+07 1.0601e+07 1.0876e+07 1.31239e+07 

@@ -1,7 +1,7 @@
 
-Gurobi 12.0.1 (win64) logging started Thu Dec 10 13:00:18 2026
+Gurobi 12.0.1 (win64) logging started Sat Dec 12 12:54:59 2026
 
-Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2\Pol300v6\Pol300v6_Poly46_6.log"
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2_Rerun\Pol300v6\Pol300v6_Poly46_6.log"
 Set parameter OutputFlag to value 1
 Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
 
@@ -21,7 +21,7 @@ Coefficient statistics:
   Bounds range     [1e+00, 1e+04]
   RHS range        [1e+00, 4e+04]
 Presolve removed 160 rows and 9 columns
-Presolve time: 0.01s
+Presolve time: 0.00s
 Presolved: 258 rows, 152 columns, 1588 nonzeros
 Variable types: 80 continuous, 72 integer (72 binary)
 Found heuristic solution: objective 1.957656e+07
@@ -72,7 +72,7 @@ Cutting planes:
   RLT: 19
   Relax-and-lift: 18
 
-Explored 519 nodes (7257 simplex iterations) in 0.48 seconds (0.12 work units)
+Explored 519 nodes (7257 simplex iterations) in 0.67 seconds (0.12 work units)
 Thread count was 32 (of 96 available processors)
 
 Solution count 7: 1.38536e+07 1.38798e+07 1.40975e+07 ... 1.95766e+07
