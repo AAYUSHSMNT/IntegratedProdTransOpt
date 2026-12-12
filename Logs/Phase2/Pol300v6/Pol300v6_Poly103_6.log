@@ -1,0 +1,52 @@
+
+Gurobi 12.0.1 (win64) logging started Sat Dec 12 12:40:36 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2_Rerun\Pol300v6\Pol300v6_Poly103_6.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 68 rows, 31 columns and 168 nonzeros
+Model fingerprint: 0x8cf035bb
+Variable types: 19 continuous, 12 integer (12 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [4e+01, 9e+05]
+  Bounds range     [1e+00, 1e+04]
+  RHS range        [1e+00, 4e+04]
+Found heuristic solution: objective 5369072.8727
+Presolve removed 30 rows and 4 columns
+Presolve time: 0.00s
+Presolved: 38 rows, 27 columns, 135 nonzeros
+Variable types: 15 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 2.630417e+06, 18 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2630417.38    0   11 5369072.87 2630417.38  51.0%     -    0s
+H    0     0                    4201186.0684 2630417.38  37.4%     -    0s
+H    0     0                    4035763.0986 3778024.27  6.39%     -    0s
+     0     0 4035763.10    0   10 4035763.10 4035763.10  0.00%     -    0s
+
+Cutting planes:
+  Learned: 1
+  Implied bound: 12
+  MIR: 3
+  RLT: 4
+  Relax-and-lift: 1
+
+Explored 1 nodes (44 simplex iterations) in 0.02 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 3: 4.03576e+06 4.20119e+06 5.36907e+06 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.035763098611e+06, best bound 4.035763098611e+06, gap 0.0000%

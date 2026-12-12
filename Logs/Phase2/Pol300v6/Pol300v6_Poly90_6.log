@@ -1,0 +1,52 @@
+
+Gurobi 12.0.1 (win64) logging started Sat Dec 12 14:55:30 2026
+
+Set parameter LogFile to value "C:\Users\aayush.WIN-BG99BFGPU6S\Desktop\Polyhouse\Logs\Phase2_Rerun\Pol300v6\Pol300v6_Poly90_6.log"
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (win64 - Windows Server 2019.0 (17763.2))
+
+CPU model: Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 48 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  7200
+LogToConsole  0
+
+Optimize a model with 68 rows, 31 columns and 168 nonzeros
+Model fingerprint: 0x4b13aa18
+Variable types: 19 continuous, 12 integer (12 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+04]
+  Objective range  [2e+01, 8e+05]
+  Bounds range     [1e+00, 1e+04]
+  RHS range        [1e+00, 4e+04]
+Found heuristic solution: objective 6290745.0653
+Presolve removed 30 rows and 4 columns
+Presolve time: 0.01s
+Presolved: 38 rows, 27 columns, 135 nonzeros
+Variable types: 15 continuous, 12 integer (12 binary)
+
+Root relaxation: objective 2.557330e+06, 19 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2557330.27    0   12 6290745.07 2557330.27  59.3%     -    0s
+H    0     0                    5062092.3416 2557330.27  49.5%     -    0s
+H    0     0                    4825627.9027 2557330.27  47.0%     -    0s
+H    0     0                    4422682.8814 2557330.27  42.2%     -    0s
+
+Cutting planes:
+  Learned: 1
+  Gomory: 2
+  Implied bound: 13
+  MIR: 1
+  RLT: 3
+
+Explored 1 nodes (19 simplex iterations) in 0.04 seconds (0.00 work units)
+Thread count was 32 (of 96 available processors)
+
+Solution count 4: 4.42268e+06 4.82563e+06 5.06209e+06 6.29075e+06 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.422682881447e+06, best bound 4.422682881447e+06, gap 0.0000%
