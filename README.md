@@ -77,7 +77,7 @@ In the file names, the number after `Pol` is the number of locations and the dig
 ## Data sources
 
 - **Road distances**: Google Maps.
-- **Transportation tariffs** (fixed and distance-dependent costs): estimates from TruckGuru (https://www.truckguru.com), in nominal INR with no inflation adjustment.
+- **Transportation tariffs** (fixed and distance-dependent costs): estimates from TruckGuru (https://truckguru.co.in), in nominal INR with no inflation adjustment.
 - **Empty vehicle weights**: representative values based on Tata Motors commercial vehicle specifications.
 - **Crop yields per acre**: Uttarakhand State Horticulture Department.
 - **Labour wages**: National Bank for Agriculture and Rural Development (NABARD).
