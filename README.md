@@ -79,8 +79,13 @@ In the file names, the number after `Pol` is the number of locations and the dig
 - **Road distances**: Google Maps.
 - **Transportation tariffs** (fixed and distance-dependent costs): estimates from TruckGuru (https://truckguru.co.in), in nominal INR with no inflation adjustment.
 - **Empty vehicle weights**: representative values based on Tata Motors commercial vehicle specifications.
-- **Crop yields per acre**: Uttarakhand State Horticulture Department.
-- **Labour wages**: National Bank for Agriculture and Rural Development (NABARD).
-- **Demand**: synthetically generated weekly demand at each DC (see Section 4.1 of the paper).
+- **Demand**: synthetically generated weekly demand at each DC; its magnitude is checked against market arrival data (APMC Azadpur and markets in Uttarakhand).
+- **Yields and production costs**: representative estimates, checked against published studies of protected cultivation and cultivation-cost data.
 
-Section 4.1 of the paper describes how these data are converted into model parameters.
+Section 4.1 of the paper describes how these data are converted into model parameters and gives the references.
+
+## License
+
+The code in this repository (the notebook and `model.mod`) is released under the MIT License; see `LICENSE`.
+
+The distance matrices and transportation cost estimates in `Data/` are derived from Google Maps and TruckGuru. They are provided only to reproduce the results in the paper and remain subject to the terms of those services; the MIT License does not apply to them.
